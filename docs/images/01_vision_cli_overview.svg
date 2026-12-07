@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360">
+  <rect width="960" height="360" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="960" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="960" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="480" y="24" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">VISION v1.0.0 — Zero-Trust Microsegmentation &amp; Lateral Defense</text>
+  <text x="24" y="58" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">$ python3 -m vision.cli --scenario scenarios/enterprise_network.json</text>
+  <text x="24" y="82" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">========================================================================</text>
+  <text x="24" y="104" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> VISION v1.0.0 // ZERO-TRUST MICROSEGMENTATION &amp; LATERAL DEFENSE</text>
+  <text x="24" y="126" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> Target: Stark FinTech Core Infrastructure</text>
+  <text x="24" y="148" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">========================================================================</text>
+  <text x="24" y="170" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> Zero-Trust Maturity Score : 0/100</text>
+  <text x="24" y="192" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> Maturity Grade            : STAGE 1 — TRADITIONAL PERIMETER / CRITICAL EXPOSURE (D)</text>
+  <text x="24" y="214" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> Deployment Gate           : BLOCKED</text>
+  <text x="24" y="236" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> Crown-Jewel Attack Paths  : 3 (Blast Radius: 9 nodes)</text>
+  <text x="24" y="258" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">------------------------------------------------------------------------</text>
+  <text x="24" y="280" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [CRITICAL] Findings: 4 | [HIGH]: 2 | [MEDIUM]: 2</text>
+  <text x="24" y="302" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> Engines Executed: SegmentationAuditor, LateralMovementHunter, PolicyVerifier</text>
+  <text x="24" y="324" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">========================================================================</text>
+</svg>

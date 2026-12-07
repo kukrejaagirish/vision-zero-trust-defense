@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316">
+  <rect width="960" height="316" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="960" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="960" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="480" y="24" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">VISION — Lateral Movement Graph &amp; MITRE T1021 Telemetry Hunter</text>
+  <text x="24" y="58" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">$ vision --module lateral-hunter --entry dmz-bastion</text>
+  <text x="24" y="82" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [LateralMovementHunter] Entry Node: dmz-bastion | Blast Radius: 9 nodes</text>
+  <text x="24" y="104" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> Discovered Attack Paths to Crown Jewels:</text>
+  <text x="24" y="126" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   -&gt; dmz-bastion -&gt; app-gateway -&gt; payments-api -&gt; ledger-db-primary</text>
+  <text x="24" y="148" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   -&gt; dmz-bastion -&gt; app-gateway -&gt; payments-api -&gt; swift-bridge</text>
+  <text x="24" y="170" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   -&gt; dmz-bastion -&gt; ci-runner-01 -&gt; k8s-control-plane -&gt; hsm-key-vault</text>
+  <text x="24" y="192" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">------------------------------------------------------------------------</text>
+  <text x="24" y="214" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [CRITICAL] Lateral Pivot Attempt via SSH (UNVERIFIED_KEY) (MITRE-T1021)</text>
+  <text x="24" y="236" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   Source `dmz-bastion-02` pivoted to `ci-runner-01` using `UNVERIFIED_KEY`.</text>
+  <text x="24" y="258" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [CRITICAL] Lateral Pivot Attempt via SMB (NTLM_HASH) (MITRE-T1021)</text>
+  <text x="24" y="280" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   Source `ci-runner-01` pivoted to `payments-win-jump01` using `NTLM_HASH`.</text>
+</svg>

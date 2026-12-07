@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250">
+  <rect width="960" height="250" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="960" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="960" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="480" y="24" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">VISION — NIST SP 800-207 Policy Verifier &amp; Executive Scorecard</text>
+  <text x="24" y="58" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">$ PYTHONPATH=. python3 -m unittest discover -s tests -v</text>
+  <text x="24" y="82" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [ZeroTrustPolicyVerifier] Auditing NIST SP 800-207 IAM &amp; Device Posture...</text>
+  <text x="24" y="104" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [CRITICAL] Privileged Policy `Tier0-Domain-Admin-Breakglass` Missing Hardware/FIDO2 MFA (NIST-800-207-AUTH)</text>
+  <text x="24" y="126" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [HIGH] Unmanaged Device Allowed in `Corp-VPN-Developer-Access` (ZT-DEVICE-01)</text>
+  <text x="24" y="148" fill="#e3b341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [MEDIUM] Excessive Session TTL (720m) in `Corp-VPN-Developer-Access` (ZT-SESSION-04)</text>
+  <text x="24" y="170" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">------------------------------------------------------------------------</text>
+  <text x="24" y="192" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> FINAL SCORE: 0/100 | GATE: BLOCKED | GRADE: STAGE 1 — TRADITIONAL PERIMETER / CRITICAL EXPOSURE (D)</text>
+  <text x="24" y="214" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> Unit Test Suite: 6/6 PASSED (0.000s)</text>
+</svg>
