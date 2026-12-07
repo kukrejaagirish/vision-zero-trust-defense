@@ -1,0 +1,101 @@
+{
+  "organization": "Stark FinTech Core Infrastructure",
+  "rules": [
+    {
+      "id": "SG-DMZ-001",
+      "source_cidr": "0.0.0.0/0",
+      "port": 22,
+      "target_zone": "dmz-bastion",
+      "mtls_enforced": false,
+      "action": "ALLOW"
+    },
+    {
+      "id": "NP-PAY-004",
+      "source_cidr": "10.20.0.0/16",
+      "port": 5432,
+      "target_zone": "payments-core",
+      "east_west_wildcard": true,
+      "mtls_enforced": true,
+      "action": "ALLOW"
+    },
+    {
+      "id": "NP-LEDGER-009",
+      "source_cidr": "10.30.1.0/24",
+      "port": 8443,
+      "target_zone": "ledger-mesh",
+      "east_west_wildcard": false,
+      "mtls_enforced": false,
+      "action": "ALLOW"
+    },
+    {
+      "id": "NP-VAULT-012",
+      "source_cidr": "10.99.0.10/32",
+      "port": 443,
+      "target_zone": "hsm-vault",
+      "east_west_wildcard": false,
+      "mtls_enforced": true,
+      "action": "ALLOW"
+    }
+  ],
+  "topology": {
+    "dmz-bastion": ["app-gateway", "ci-runner-01"],
+    "app-gateway": ["payments-api", "user-profile-svc"],
+    "ci-runner-01": ["payments-api", "k8s-control-plane"],
+    "payments-api": ["ledger-db-primary", "swift-bridge"],
+    "k8s-control-plane": ["hsm-key-vault", "ledger-db-primary"]
+  },
+  "compromised_entry": "dmz-bastion",
+  "crown_jewels": ["ledger-db-primary", "hsm-key-vault", "swift-bridge"],
+  "telemetry_events": [
+    {
+      "timestamp": "2026-12-07T07:42:11Z",
+      "src_host": "dmz-bastion-02",
+      "dst_host": "ci-runner-01",
+      "dst_zone": "build-prod",
+      "protocol": "SSH",
+      "auth_type": "UNVERIFIED_KEY"
+    },
+    {
+      "timestamp": "2026-12-07T07:44:05Z",
+      "src_host": "ci-runner-01",
+      "dst_host": "payments-win-jump01",
+      "dst_zone": "payments-core",
+      "protocol": "SMB",
+      "auth_type": "NTLM_HASH"
+    },
+    {
+      "timestamp": "2026-12-07T07:45:00Z",
+      "src_host": "payments-api",
+      "dst_host": "hsm-vault",
+      "dst_zone": "hsm-vault",
+      "protocol": "HTTPS",
+      "auth_type": "SPIFFE_MTLS"
+    }
+  ],
+  "policies": [
+    {
+      "name": "Tier0-Domain-Admin-Breakglass",
+      "scope": "iam-tier0",
+      "privileged": true,
+      "mfa_required": false,
+      "device_posture_checked": true,
+      "session_ttl_minutes": 120
+    },
+    {
+      "name": "Corp-VPN-Developer-Access",
+      "scope": "iam-engineering",
+      "privileged": false,
+      "mfa_required": true,
+      "device_posture_checked": false,
+      "session_ttl_minutes": 720
+    },
+    {
+      "name": "HSM-Hardware-Operator",
+      "scope": "hsm-vault",
+      "privileged": true,
+      "mfa_required": true,
+      "device_posture_checked": true,
+      "session_ttl_minutes": 60
+    }
+  ]
+}
